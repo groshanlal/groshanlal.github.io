@@ -2,7 +2,7 @@
 layout: post
 title:  "A/B Testing or Hypothesis Testing"
 date:   2026-11-20
-categories: [articial_intelligence]
+categories: [artificial_intelligence]
 mathjax: true
 ---
 
@@ -34,14 +34,25 @@ How many samples do we need to be sure that we can reject the null hypothesis wh
 Intuitively, we would need lot more samples when the treatment is only slightly better than control. Let us assume that $\mu_A  = \mu_B + \Delta$. Then $\overline X_A - \overline X_B$ would be from $\mathcal N(\Delta, \frac{\sigma^2}{n/2})$ instead of being from $\mathcal N(0, \frac{\sigma^2}{n/2})$ as we would have assumed under the null hypothesis. 
 
 The p-value for rejection would be when we observe the sample mean difference is above or beyond $z_{1-\alpha}$ (for a one-sided test). If we know that we did not have enough evidence to reject the null hypothesis, the observed value $D$ lies in the region: 
-$$\frac{D}{\sigma / \sqrt\frac{n}{2}} \leq z_{1-\alpha}$$However, if the alternate hypothesis were true, instead of the null hypothesis, the underlying distribution becomes $\mathcal N(\Delta, \frac{\sigma^2}{n/2})$. The probability of not being able to reject the null hypothesis is supposed to be $\beta$:
+
+$$\frac{D}{\sigma / \sqrt\frac{n}{2}} \leq z_{1-\alpha}$$
+
+However, if the alternate hypothesis were true, instead of the null hypothesis, the underlying distribution becomes $\mathcal N(\Delta, \frac{\sigma^2}{n/2})$. The probability of not being able to reject the null hypothesis is supposed to be $\beta$:
+
 $$P(\frac{D}{\sigma/ \sqrt\frac{n}{2}} \leq z_{1-\alpha}) = \beta$$
+
 $$P(\frac{D - \Delta}{\sigma/ \sqrt\frac{n}{2}} \leq z_{1-\alpha} - \frac{\Delta}{\sigma/ \sqrt\frac{n}{2}}) = \beta$$
+
 $$z_{1-\alpha} - \frac{\Delta}{\sigma/ \sqrt\frac{n}{2}}  = z_\beta$$
+
 $$z_{1-\alpha} - z_\beta  =  \frac{\Delta}{\sigma/ \sqrt\frac{n}{2}}$$
+
 We know that: $-z_\beta = z_{1-\beta}$. Applying this to the above gives:
+
 $$z_{1-\alpha} + z_{1-\beta} =  \frac{\Delta}{\sigma/ \sqrt\frac{n}{2}}$$
+
 $$n = 2  (\frac{z_{1-\alpha} + z_{1-\beta}}{\Delta/\sigma})^2 $$
+
 We note that we need higher $n$ if we need lower $\beta$. Similarly, we need a higher $n$ if $\Delta$ is smaller. 
 
 ### Minimum Detectable Effect

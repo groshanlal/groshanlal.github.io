@@ -2,7 +2,7 @@
 layout: post
 title:  "Intro to Reinforcement Learning"
 date:   2026-07-30
-categories: [articial_intelligence]
+categories: [artificial_intelligence]
 mathjax: true
 ---
 
