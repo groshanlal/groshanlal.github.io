@@ -30,6 +30,13 @@ github_username:  groshanlal
 linkedin_username: g-roshan-lal-ba321576
 google_scholar_username: Ieq0SW0AAAAJ
 
+# Kept in the repo (and shown on GitHub) but not published on the website.
+# Jekyll defaults are listed too, because GitHub Pages' Jekyll 3.x may replace them.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
 # Build settings
 theme: minima
 header_pages:
@@ -61,3 +68,10 @@ plugins:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Keep utility files out of sitemap.xml (file stays published unchanged).
+defaults:
+  - scope:
+      path: "google1c721c99c504cc42.html"
+    values:
+      sitemap: false
