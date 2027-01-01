@@ -2,8 +2,11 @@
 layout: post
 title:  "Buddhism Beyond the Jargon"
 date:   2026-05-26
-categories: [social]
+categories: [society]
 mathjax: true
+redirect_from:
+  - /social/2026/05/26/buddhism.html
+  - /society/2026/05/26/buddhism.html
 ---
 
 I recently found a short book called “The Buddha’s Teachings” by Thanissaro Bhikkhu. This small 40-page introduction explains Buddhist teachings along with some history about who the Buddha was, what the core Buddhist texts are, and what early practitioners were like. This essay is mostly a summary of what I understood from this book.

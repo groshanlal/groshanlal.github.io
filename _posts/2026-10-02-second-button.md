@@ -2,8 +2,11 @@
 layout: post
 title:  "The Second Button"
 date:   2026-10-02
-categories: [short_story]
+categories: [stories]
 mathjax: true
+redirect_from:
+  - /short_story/2026/10/02/second-button.html
+  - /short_stories/2026/10/02/second-button.html
 ---
 There was once a product: a screen with a button. It had 1000 customers. On any day, 100 customers would click the button. Only in 80 cases, the button did the right job. The team came to know about the 20 failures. The engineer started thinking about a fix. 
 

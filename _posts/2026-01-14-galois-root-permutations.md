@@ -2,21 +2,24 @@
 layout: post
 title:  "Rediscovering Galois Theory: Part-5"
 date:   2026-01-14
-categories: [mathematics]
+categories: [math]
 mathjax: true
+redirect_from:
+  - /math/2026/01/14/galois-5.html
+  - /mathematics/2026/01/14/galois-5.html
 ---
 # Table of Contents
 This is Part 5 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](galois-1.html)
- - [Part 2: Solving Polynomials upto degree 4](galois-2.html)
- - [Part 3: Lagrange Resolvent](galois-3.html)
- - [Part 4: Fields](galois-4.html)
- - [Part 5: Root Permutations](galois-5.html)
- - [Part 6: Groups](galois-6.html)
- - [Part 7: Factorization of the Resolvent Polynomial](galois-7.html)
- - [Part 8: Solvability](galois-8.html)
+ - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
+ - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
+ - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
+ - [Part 4: Fields](/math/galois-field-extensions/)
+ - [Part 5: Root Permutations](/math/galois-root-permutations/)
+ - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
+ - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
+ - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
 # Part 5: Root Permutations
 
@@ -194,4 +197,4 @@ So far we have found that:
 2.  A polynomial in $(r_1,r_2,\ldots,r_n)$ can be evaluated to a known  
     quantity in $K$ if and only if it is invariant to these same permutations.
 
-**Continue Reading: [Part 6: Groups](galois-6.html)**
+**Continue Reading: [Part 6: Groups](/math/galois-groups-and-automorphisms/)**

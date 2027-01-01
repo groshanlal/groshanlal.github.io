@@ -33,9 +33,13 @@ google_scholar_username: Ieq0SW0AAAAJ
 theme: minima
 header_pages:
   - blog.markdown
+# Post URLs: /<category>/<filename-slug>/ (no dates). Changing this, a category, or a filename changes URLs.
+permalink: /:categories/:title/
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # Exclude from processing.
 # The following items will not be processed, by default.

@@ -2,8 +2,12 @@
 layout: post
 title:  "Debt and the Hidden Imbalance of Risk"
 date:   2026-03-24
-categories: [social]
+categories: [society]
 mathjax: true
+redirect_from:
+  - /finance/2026/03/24/debt.html
+  - /social/2026/03/24/debt.html
+  - /society/2026/03/24/debt.html
 ---
 
 A hallmark of modern economies is a mature financial system. At its core lies a simple idea: debt, the ability to borrow money now and repay later. Debt helps people bridge the time-gap between income and spending, acquire assets, invest in business opportunities, and build wealth over time.

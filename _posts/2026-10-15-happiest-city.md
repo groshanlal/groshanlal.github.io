@@ -2,8 +2,11 @@
 layout: post
 title:  "The Happiest City"
 date:   2026-10-15
-categories: [short_story]
+categories: [stories]
 mathjax: true
+redirect_from:
+  - /short_story/2026/10/15/happiest-city.html
+  - /short_stories/2026/10/15/happiest-city.html
 ---
 
 # Chapter 1: The Happiness Survey

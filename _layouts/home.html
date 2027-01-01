@@ -16,7 +16,7 @@ layout: default
         {%- assign all_categories = all_categories | append: cat | append: "," -%}
       {%- endfor -%}
     {%- endfor -%}
-    {%- assign desired_order = "artificial_intelligence,short_story,social,mathematics" | split: "," -%}
+    {%- assign desired_order = "ai,math,stories,society" | split: "," -%}
     {%- assign raw_list = all_categories | split: "," | uniq -%}
     {%- assign ordered_categories = "" -%}
     {%- for desired in desired_order -%}
@@ -38,7 +38,7 @@ layout: default
     <div class="category-nav">
       {%- for category in category_list -%}
         {%- if category != "" -%}
-          {%- assign cat_display = category | replace: "_", " " | capitalize -%}
+          {%- assign cat_display = "" -%}{%- assign cat_words = category | split: "_" -%}{%- for w in cat_words -%}{%- assign cat_word = w | capitalize -%}{%- assign cat_display = cat_display | append: " " | append: cat_word -%}{%- endfor -%}{%- assign cat_display = cat_display | strip -%}{%- case category -%}{%- when "ai" -%}{%- assign cat_display = "Artificial Intelligence" -%}{%- when "math" -%}{%- assign cat_display = "Mathematics" -%}{%- when "stories" -%}{%- assign cat_display = "Short Stories" -%}{%- endcase -%}
           {%- assign cat_posts = site.posts | where_exp: "post", "post.categories contains category" -%}
           <a class="category-badge" href="#{{ category }}">{{ cat_display }} ({{ cat_posts.size }})</a>
         {%- endif -%}
@@ -48,7 +48,7 @@ layout: default
     {%- comment -%} Posts grouped by category {%- endcomment -%}
     {%- for category in category_list -%}
       {%- if category != "" -%}
-        {%- assign cat_display = category | replace: "_", " " | capitalize -%}
+        {%- assign cat_display = "" -%}{%- assign cat_words = category | split: "_" -%}{%- for w in cat_words -%}{%- assign cat_word = w | capitalize -%}{%- assign cat_display = cat_display | append: " " | append: cat_word -%}{%- endfor -%}{%- assign cat_display = cat_display | strip -%}{%- case category -%}{%- when "ai" -%}{%- assign cat_display = "Artificial Intelligence" -%}{%- when "math" -%}{%- assign cat_display = "Mathematics" -%}{%- when "stories" -%}{%- assign cat_display = "Short Stories" -%}{%- endcase -%}
         {%- assign cat_posts = site.posts | where_exp: "post", "post.categories contains category" -%}
 
         <div class="category-section" id="{{ category }}">

@@ -2,8 +2,11 @@
 layout: post
 title:  "The Three Trucks And Infra Upgrade"
 date:   2026-05-18
-categories: [short_story]
+categories: [stories]
 mathjax: true
+redirect_from:
+  - /short_story/2026/05/18/trucks.html
+  - /short_stories/2026/05/18/trucks.html
 ---
 # The Grocery Store
 

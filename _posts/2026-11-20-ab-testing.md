@@ -2,8 +2,11 @@
 layout: post
 title:  "A/B Testing or Hypothesis Testing"
 date:   2026-11-20
-categories: [artificial_intelligence]
+categories: [ai]
 mathjax: true
+redirect_from:
+  - /articial_intelligence/2026/11/20/hypothesis-testing.html
+  - /artificial_intelligence/2026/11/20/hypothesis-testing.html
 ---
 
 These are my notes on A/B Testing, also called Hypothesis Testing in Statistics. It goes through what does it mean to test a hypothesis using data, what does the setup look like, what actually gets measured and what can potentially go wrong.

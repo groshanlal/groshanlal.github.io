@@ -2,8 +2,11 @@
 layout: post
 title:  "Intro to Reinforcement Learning"
 date:   2026-07-30
-categories: [artificial_intelligence]
+categories: [ai]
 mathjax: true
+redirect_from:
+  - /articial_intelligence/2026/07/30/reinforcement-learning.html
+  - /artificial_intelligence/2026/07/30/reinforcement-learning.html
 ---
 
 These are my notes from studying Reinforcement Learning. Much of this material comes from Sutton and Barto's textbook on Reinforcement Learning.
