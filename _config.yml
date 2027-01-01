@@ -37,6 +37,10 @@ exclude:
   - Gemfile
   - Gemfile.lock
 
+# jekyll-redirect-from: keep the redirect pages but don't publish the redirects.json list.
+redirect_from:
+  json: false
+
 # Build settings
 theme: minima
 header_pages:
