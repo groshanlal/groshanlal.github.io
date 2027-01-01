@@ -10,12 +10,7 @@ mathjax: true
 redirect_from:
   - /artificial_intelligence/2026/12/26/attention-1.html
 ---
-## Table of Contents
-This is a multi-part series on Attention Mechanism, based on my own study-notes. To navigate to any other part within this series, click on the corresponding link below.
- - [Part 1: Causal Self-Attention](/ai/causal-self-attention/)
- - [Part 2: KV Cache](/ai/kv-cache/)
-
-## Part 1: Causal Self-Attention
+## Causal Self-Attention
 Causal Self-attention allows each token to look at other tokens preceding it and mix information from them into the current token. This mechanism is a fundamental building block of Large Language Models (LLMs).
 
 Self-Attention uses three different learned embeddings per token:
@@ -100,6 +95,3 @@ $W_O$ mixes information across heads for the same token. It never mixes across t
 
 ### Reference
  - [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762): The original Transformer paper. It introduced the Transformer architecture, using causal self-attention mechanism described here and demonstrated that attention-based architectures could replace recurrent neural networks (RNNs) for sequence-to-sequence tasks such as language translation.
-
-
-**Continue Reading: [Part 2: KV Cache](/ai/kv-cache/)**

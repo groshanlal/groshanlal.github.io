@@ -1,0 +1,50 @@
+{%- comment -%}
+  Series navigation for posts with `series:` and `part:` front matter.
+  Usage: {% include series-nav.html position="top" %} or position="bottom".
+  Parts are ordered by `part`, not by date. Titles starting with
+  "<series>: " are shown without that prefix inside the series list.
+{%- endcomment -%}
+{%- if page.series -%}
+  {%- assign series_posts = site.posts | where: "series", page.series | sort: "part" -%}
+  {%- assign series_prefix = page.series | append: ": " -%}
+  {%- assign series_total = series_posts.size -%}
+
+  {%- if include.position == "label" -%}
+    <p class="series-label"><a href="{{ '/blog/' | relative_url }}#{{ page.series | slugify }}">{{ page.series | escape }}</a> · Part {{ page.part }} of {{ series_total }}</p>
+
+  {%- elsif include.position == "top" -%}
+    <nav class="series-box" aria-label="{{ page.series | escape }} series">
+      <p class="series-box-title">This post is part {{ page.part }} of {{ series_total }} in the series <strong>{{ page.series | escape }}</strong>.</p>
+      <ol>
+        {%- for p in series_posts -%}
+          {%- assign label = p.title | remove_first: series_prefix -%}
+          {%- if p.url == page.url -%}
+            <li aria-current="page"><strong>{{ label | escape }}</strong></li>
+          {%- else -%}
+            <li><a href="{{ p.url | relative_url }}">{{ label | escape }}</a></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ol>
+    </nav>
+
+  {%- elsif include.position == "bottom" -%}
+    {%- assign prev_post = nil -%}
+    {%- assign next_post = nil -%}
+    {%- for p in series_posts -%}
+      {%- if p.url == page.url -%}
+        {%- unless forloop.first -%}{%- assign prev_index = forloop.index0 | minus: 1 -%}{%- assign prev_post = series_posts[prev_index] -%}{%- endunless -%}
+        {%- unless forloop.last -%}{%- assign next_index = forloop.index0 | plus: 1 -%}{%- assign next_post = series_posts[next_index] -%}{%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if prev_post or next_post -%}
+      <nav class="series-pager" aria-label="{{ page.series | escape }} series: previous and next">
+        {%- if prev_post -%}
+          <a class="series-prev" href="{{ prev_post.url | relative_url }}">← Previous: {{ prev_post.title | remove_first: series_prefix | escape }}</a>
+        {%- endif -%}
+        {%- if next_post -%}
+          <a class="series-next" href="{{ next_post.url | relative_url }}">Next: {{ next_post.title | remove_first: series_prefix | escape }} →</a>
+        {%- endif -%}
+      </nav>
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}

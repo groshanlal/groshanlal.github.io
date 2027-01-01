@@ -11,20 +11,7 @@ redirect_from:
   - /math/2026/01/14/galois-6.html
   - /mathematics/2026/01/14/galois-6.html
 ---
-## Table of Contents
-This is Part 6 out of the 8 part series on Galois Theory. 
-
-To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
- - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
- - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
- - [Part 4: Fields](/math/galois-field-extensions/)
- - [Part 5: Root Permutations](/math/galois-root-permutations/)
- - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
- - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
- - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
-
-## Part 6: Groups
+## Groups
 
 In the last section, we observed that the allowed root permutations of 
 $(r_1,r_2,\ldots,r_n)$ map one root of $g$ to another root. And we also observed that, for any any two roots $t$ and $t'$, we can find the corresponding root permutation that maps $t \to t'$.
@@ -114,5 +101,3 @@ What we know so far:
     $K(r_1,r_2,\ldots,r_n)$ such that it leaves $K$ fixed.
 3.  The permutations in the Galois Group collectively fix only $K$ and 
     nothing more. If some $x$ is fixed under all $\sigma \in$ Galois Group, then $x \in K$.  
-
-**Continue Reading: [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)**

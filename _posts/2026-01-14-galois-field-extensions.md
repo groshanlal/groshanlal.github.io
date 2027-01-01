@@ -11,20 +11,7 @@ redirect_from:
   - /math/2026/01/14/galois-4.html
   - /mathematics/2026/01/14/galois-4.html
 ---
-## Table of Contents
-This is Part 4 out of the 8 part series on Galois Theory. 
-
-To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
- - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
- - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
- - [Part 4: Fields](/math/galois-field-extensions/)
- - [Part 5: Root Permutations](/math/galois-root-permutations/)
- - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
- - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
- - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
-
-## Part 4: Fields
+## Fields
 
 From now on, we consider all known quantities to come from a "Field". A
 field is closed under the basic algebraic operations like addition,
@@ -81,6 +68,3 @@ So far we have found that:
 2.  Lagrange's Theorem in resolvents can be stated as: $K(t) = K(r_1, r_2, \ldots, r_n)$. Solving for the roots of the
     polynomial $f(x)$ is equivalent to solving for the resolvent
     polynomial $g(x)$. 
-
-
-**Continue Reading: [Part 5: Root Permutations](/math/galois-root-permutations/)**

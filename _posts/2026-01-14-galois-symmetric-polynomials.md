@@ -12,20 +12,7 @@ redirect_from:
   - /math/2026/01/14/galois-1.html
   - /mathematics/2026/01/14/galois-1.html
 ---
-## Table of Contents
-This is Part 1 out of the 8 part series on Galois Theory. 
-
-To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
- - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
- - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
- - [Part 4: Fields](/math/galois-field-extensions/)
- - [Part 5: Root Permutations](/math/galois-root-permutations/)
- - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
- - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
- - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
-
-## Part 1: Prerequisites
+## Prerequisites
 
 ### Introduction
 
@@ -124,5 +111,3 @@ Here is a summary of what we know:
 1.  Given a polynomial $f(x)$, the elementary symmetric polynomial in roots are known values.
 
 2.  Any symmetric polynomial in roots can be expressed in terms of known values.
-
-**Continue Reading: [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)**

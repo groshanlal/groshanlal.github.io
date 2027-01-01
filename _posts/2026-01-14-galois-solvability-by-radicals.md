@@ -11,20 +11,7 @@ redirect_from:
   - /math/2026/01/14/galois-8.html
   - /mathematics/2026/01/14/galois-8.html
 ---
-## Table of Contents
-This is Part 8 out of the 8 part series on Galois Theory. 
-
-To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
- - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
- - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
- - [Part 4: Fields](/math/galois-field-extensions/)
- - [Part 5: Root Permutations](/math/galois-root-permutations/)
- - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
- - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
- - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
-
-## Part 8: Solvability
+## Solvability
 
 In the previous section we saw that the Galois Group reduces into a normal subgroup when we factorize the resolvent polynomial. The opposite of this statement is also true. 
 

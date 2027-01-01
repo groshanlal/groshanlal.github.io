@@ -11,21 +11,7 @@ redirect_from:
   - /math/2026/01/14/galois-2.html
   - /mathematics/2026/01/14/galois-2.html
 ---
-## Table of Contents
-This is Part 2 out of the 8 part series on Galois Theory. 
-
-To navigate to any other part, click on the corresponding link below.
- - [Part 1: Prerequisites](/math/galois-symmetric-polynomials/)
- - [Part 2: Solving Polynomials upto degree 4](/math/galois-solving-cubics-and-quartics/)
- - [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)
- - [Part 4: Fields](/math/galois-field-extensions/)
- - [Part 5: Root Permutations](/math/galois-root-permutations/)
- - [Part 6: Groups](/math/galois-groups-and-automorphisms/)
- - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
- - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
-
-## Part 2: Solving Polynomials upto degree 4
-
+## Solving Polynomials upto degree 4
 ### Quadratic Polynomial
 
 Consider the polynomial $f(x) = x^2 + ax + b$. It can be solved by
@@ -235,5 +221,3 @@ In all these approaches, the first step has been to identify another
 polynomial that is both easier to solve and can help with finding the
 roots of the original polynomial. We call this polynomial the
 **"Resolvent Polynomial\"**.
-
-**Continue Reading: [Part 3: Lagrange Resolvent](/math/galois-lagrange-resolvents/)**
