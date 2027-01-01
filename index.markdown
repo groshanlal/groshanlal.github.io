@@ -1,5 +1,6 @@
 ---
 layout: default
+description: "Applied Scientist working on AI agents for long-horizon planning and reasoning. Blog on AI, LLMs and mathematics."
 ---
 
 <div class="home">
