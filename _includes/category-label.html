@@ -1,0 +1,7 @@
+{%- comment -%} Display label for a category slug. Usage: {% include category-label.html category=slug %} {%- endcomment -%}
+{%- case include.category -%}
+  {%- when "ai" -%}Artificial Intelligence
+  {%- when "math" -%}Mathematics
+  {%- when "stories" -%}Short Stories
+  {%- else -%}{{ include.category | capitalize }}
+{%- endcase -%}

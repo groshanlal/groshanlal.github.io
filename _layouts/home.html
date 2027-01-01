@@ -41,9 +41,8 @@ layout: default
     <div class="category-nav">
       {%- for category in category_list -%}
         {%- if category != "" -%}
-          {%- assign cat_display = "" -%}{%- assign cat_words = category | split: "_" -%}{%- for w in cat_words -%}{%- assign cat_word = w | capitalize -%}{%- assign cat_display = cat_display | append: " " | append: cat_word -%}{%- endfor -%}{%- assign cat_display = cat_display | strip -%}{%- case category -%}{%- when "ai" -%}{%- assign cat_display = "Artificial Intelligence" -%}{%- when "math" -%}{%- assign cat_display = "Mathematics" -%}{%- when "stories" -%}{%- assign cat_display = "Short Stories" -%}{%- endcase -%}
           {%- assign cat_posts = site.posts | where_exp: "post", "post.categories contains category" -%}
-          <a class="category-badge" href="#{{ category }}">{{ cat_display }} ({{ cat_posts.size }})</a>
+          <a class="category-badge" href="#{{ category }}">{% include category-label.html category=category %} ({{ cat_posts.size }})</a>
         {%- endif -%}
       {%- endfor -%}
     </div>
@@ -51,11 +50,10 @@ layout: default
     {%- comment -%} Posts grouped by category {%- endcomment -%}
     {%- for category in category_list -%}
       {%- if category != "" -%}
-        {%- assign cat_display = "" -%}{%- assign cat_words = category | split: "_" -%}{%- for w in cat_words -%}{%- assign cat_word = w | capitalize -%}{%- assign cat_display = cat_display | append: " " | append: cat_word -%}{%- endfor -%}{%- assign cat_display = cat_display | strip -%}{%- case category -%}{%- when "ai" -%}{%- assign cat_display = "Artificial Intelligence" -%}{%- when "math" -%}{%- assign cat_display = "Mathematics" -%}{%- when "stories" -%}{%- assign cat_display = "Short Stories" -%}{%- endcase -%}
         {%- assign cat_posts = site.posts | where_exp: "post", "post.categories contains category" -%}
 
         <div class="category-section" id="{{ category }}">
-          <h2 class="category-heading">{{ cat_display }}</h2>
+          <h2 class="category-heading">{% include category-label.html category=category %}</h2>
 
           {%- comment -%} Series in this category, each listed in part order {%- endcomment -%}
           {%- assign cat_series = cat_posts | where_exp: "post", "post.series" | map: "series" | uniq -%}
