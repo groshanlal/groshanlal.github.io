@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-2.html
   - /mathematics/2026/01/14/galois-2.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 2 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,9 +22,9 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 2: Solving Polynomials upto degree 4
+## Part 2: Solving Polynomials upto degree 4
 
-## Quadratic Polynomial
+### Quadratic Polynomial
 
 Consider the polynomial $f(x) = x^2 + ax + b$. It can be solved by
 completing the square:
@@ -44,7 +44,7 @@ coefficients of such a polynomial can always be found using known values
 (the coefficients of the original polynomial) and the polynomial is
 solvable using a square root alone.
 
-## Cubic Polynomial: Cardano's Method
+### Cubic Polynomial: Cardano's Method
 
 Consider the polynomial 
 
@@ -106,7 +106,7 @@ coefficients of the original polynomial). Solving this, we can obtain
 the individual roots from the system of equations for $u, v$ and
 $r_1+r_2+r_3 = -a$.
 
-## Quartic Polynomial: Ferrari's Method
+### Quartic Polynomial: Ferrari's Method
 
 Consider the polynomial 
 
@@ -202,7 +202,7 @@ correct value. This can help us identify the correct way to match the
 sums and products, which can then help us solve for the roots using
 quadratics.
 
-## Resolvent Polynomial
+### Resolvent Polynomial
 
 Here is a summary of the above methods:
 

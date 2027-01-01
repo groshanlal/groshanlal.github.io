@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-5.html
   - /mathematics/2026/01/14/galois-5.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 5 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,7 +22,7 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 5: Root Permutations
+## Part 5: Root Permutations
 
 Let us revisit the solution to the quartic using the Lagrange Resolvent
 by following the irreducible polynomial containing $t_1$ as a root.
@@ -59,7 +59,7 @@ We notice the following pattern:
 2.  These same permutations map one root of the resolvent polynomial to
     the other roots of the resolvent polynomial.
 
-## Allowed Root Permutations
+### Allowed Root Permutations
 
 $K(t) = K(r_1,r_2,\ldots,r_n)$. $t$ is a root of $g(x)$. Once we solve
 for $t$, we can recover the roots $r_1$, $r_2$, $\ldots$, $r_n$, using a
@@ -98,7 +98,7 @@ $$(r_1,r_2,\ldots,r_n) = (\phi_1(t),\phi_2(t),\ldots,\phi_n(t)) \to (\phi_1(t'),
 
 as "Allowed Permutation" derived from $t \to t'$.
 
-## Allowed Root Permutation maps one root of $g$ to another root of $g$ 
+### Allowed Root Permutation maps one root of $g$ to another root of $g$ 
 
 Consider a root permutation $\sigma$ that maps 
 
@@ -145,7 +145,7 @@ Thus, when $t_1 = t$, we have $t_2 = t'$.
 
 We have shown that given any two roots $t, t'$ of $g$, we can define a root permutation that maps $t \to t'$. This same root permutations maps every root of $g$ to other roots of $g$. 
 
-## Polynomial Expressions in Roots that can be evaluated
+### Polynomial Expressions in Roots that can be evaluated
 
 Consider any polynomial expression in roots:
 $\psi(r_1, r_2,\ldots,r_n)$. We know that

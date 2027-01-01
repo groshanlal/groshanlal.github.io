@@ -12,27 +12,27 @@ redirect_from:
 
 These are my notes on A/B Testing, also called Hypothesis Testing in Statistics. It goes through what does it mean to test a hypothesis using data, what does the setup look like, what actually gets measured and what can potentially go wrong.
 
-### Treatment vs Control
+## Treatment vs Control
 Suppose there is a treatment that generates metrics from distribution $X_A$ and a control that generates metrics from another distribution $X_B$.
 
 The question to answer in hypothesis testing: Is $X_A$ different from $X_B$. Let us assume that the default (null) hypothesis is that they are the same distribution.
 
-### Hypothesis Testing
+## Hypothesis Testing
 We can get samples from both $X_A$ and $X_B$ and compute their respective sample means: $\overline X_A$ and $\overline X_B$. 
 
 Consider the distribution of $\overline X_A - \overline X_B$. We know it is  $\mathcal N(0,\frac{\sigma^2}{n/2})$ if we have $n$ samples of $X_A$ and $n$ samples of $X_B$. Hence we know how far the observed value is from the mean. If the observed value is too extreme, we can reject the null hypothesis.
 
-### Significance
+## Significance
 What is the probability that we reject the null hypothesis wrongly? It is when we believe the treatment works when it really does not. This is called Type-I error. 
 
 Any extreme value still has a probability of occurring when the null hypothesis is true. More extreme values are less likely. In hypothesis testing, we set a predefined threshold of such Type-I errors called $\alpha$. This threshold is called Statistical Significance. When the probability of observed extreme value, the p-value $\leq  \alpha$, we consider it statistically significant to reject the null hypothesis. By default, $\alpha=0.05$.
 
-### Power
+## Power
 There is another type of error that is possible. What if we did not reject the null hypothesis when we should have rejected it? It is when the treatment actually works, but we just did not have enough evidence. This is called Type-II error.
 
 The probability threshold of Type-II error is set by $\beta$, with a default of $\beta=0.2$. This means we should be able to identify a good treatment $80\%$ of the time. This fraction is called Statistical Power.
 
-### Sample Size
+## Sample Size
 How many samples do we need to be sure that we can reject the null hypothesis when the treatment is actually effective? 
 
 Intuitively, we would need lot more samples when the treatment is only slightly better than control. Let us assume that $\mu_A  = \mu_B + \Delta$. Then $\overline X_A - \overline X_B$ would be from $\mathcal N(\Delta, \frac{\sigma^2}{n/2})$ instead of being from $\mathcal N(0, \frac{\sigma^2}{n/2})$ as we would have assumed under the null hypothesis. 
@@ -59,10 +59,10 @@ $$n = 2  (\frac{z_{1-\alpha} + z_{1-\beta}}{\Delta/\sigma})^2 $$
 
 We note that we need higher $n$ if we need lower $\beta$. Similarly, we need a higher $n$ if $\Delta$ is smaller. 
 
-### Minimum Detectable Effect
+## Minimum Detectable Effect
 In design of any hypothesis testing, we assume that $\Delta$ has a lower bound, the Minimum Detectable Effect. Given the Minimum Detectable Effect and the Statistical Power $1 - \beta$, we can then arrive at the minimum sample size $n$ required for the experiment.
 
-### p-Hacking
+## p-Hacking
 **Early Stopping:** When we don't use up the sample size decided by the above process, there is a risk of running the experiment till p-value dips below $0.05$ for the first time. If we stop the experiment at this point, we might have got lucky with few samples that indeed react better to the treatment. We might have stopped the experiment too early before we see other samples that don't react as favorably to the treatment. This is one of the classic ways for p-hacking.
 
 **Slicing Data Post-Hoc:** Another way in which p-hacking happens is after running the experiment, we can identify a subgroup on which p-value is below $0.05$. But this might have very less support for evidence and needs re-running the experiment with an updated hypothesis with enough samples.

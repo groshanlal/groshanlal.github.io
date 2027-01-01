@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-7.html
   - /mathematics/2026/01/14/galois-7.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 7 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,7 +22,7 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 7: Factorization of the Resolvent Polynomial
+## Part 7: Factorization of the Resolvent Polynomial
 
 We know from our experience of solving cubic and quartic equations that
 the process of solving the polynomial involves extending the field $K$
@@ -82,7 +82,7 @@ permutations correspond to $t_1 \to t_1$, $t_1 \to t_2$, and
 $t_1 \to t_3$. We observe that these same permutations map
 $t_4 \to t_4$, $t_4 \to t_6$, and $t_4 \to t_5$.
 
-## Subgroup
+### Subgroup
 
 When $g(x)$ can be factorized into a smaller irreducible polynomial
 $h(x)$, such that $t$ is a root of $h(x)$, we can define a new Galois
@@ -106,7 +106,7 @@ $\sigma$ maps roots of each factor of $g$ onto other roots of the same
 factor. In this way, it maps all roots of $g(x)$ to other roots of
 $g(x)$. This proves that $H$ is a subgroup $G$.
 
-## Cosets and Size of Subgroup
+### Cosets and Size of Subgroup
 
 $H$ is a subgroup of $G$. For any $\sigma \in G, \sigma \notin H$, consider the set of permutations
 
@@ -135,7 +135,7 @@ cosets of its subgroup can be carried for any group. In general, the
 size of a subgroup always divides the size of the group.
 
 
-## Polynomial Factorization
+### Polynomial Factorization
 Suppose the field $K$ is extended using a $r$ such that $r^{p} \in K$, where $p$ is a prime number. The extended field is $K(r)$.
 
 
@@ -169,7 +169,7 @@ where $\alpha$ is a primitive $p^{th}$ root of unity.
 What we have shown is that if $V(x, r)$ divides $U(x, r)$, then
 $V(x, \alpha^i r)$ divides $U(x, \alpha^i r)$.
 
-## Factorization of Resolvent Polynomial
+### Factorization of Resolvent Polynomial
 
 If $U(x, r) = g(x)$, then $U(x,r)$ is a polynomial with coefficients in $K$. If $h(x, r)$ is a factor of $U(x, r) = g(x)$, then
 all of $h(x, \alpha^i r)$ are factors of $U(x, \alpha^i r) = g(x)$.
@@ -227,7 +227,7 @@ Thus the factorization of $g$ enabled by the field extension $K(r)$ has a specia
 
 $$g(x) = h(x, r)h(x, \alpha r)h(x, \alpha^2 r) \ldots h(x, \alpha^{p-1} r)$$
 
-## Normal Subgroup
+### Normal Subgroup
 
 Let $t'$ be a root of $h(x,r)$. We know that $t'$ can be written as a
 polynomial in $t$ with coefficients in $K$: $t' = \tau(t)$. Since $h(\tau(t),r) = 0$, we know
@@ -259,7 +259,7 @@ $$\sigma^{-1} H\sigma =H$$
 Whenever, a subgroup follows this property,
 we call it a Normal Subgroup.
 
-## Examples of Normal Subgroup
+### Examples of Normal Subgroup
 Normal subgroups are a rare thing. For example in the permutation group of $S_3$, there are subgroups formed by swapping two elements:
 
 $$H = \{(r_1,r_2,r_3),(r_1,r_3,r_2)\}$$

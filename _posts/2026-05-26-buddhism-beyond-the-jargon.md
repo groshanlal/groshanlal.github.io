@@ -12,7 +12,7 @@ redirect_from:
 
 I recently found a short book called “The Buddha’s Teachings” by Thanissaro Bhikkhu. This small 40-page introduction explains Buddhist teachings along with some history about who the Buddha was, what the core Buddhist texts are, and what early practitioners were like. This essay is mostly a summary of what I understood from this book.
 
-# Lost in Translation
+## Lost in Translation
 
 Buddhism has always been an interesting topic for me. After all, what can be a more profound question than asking: Why does life always feel somewhat unsatisfactory?
 
@@ -34,7 +34,7 @@ Even the central Buddhist idea about the unsatisfactory nature of life is called
 
 This book avoids both of these pitfalls and is an easy read for a modern audience. Now, let us dive into the main teachings of the Buddha as I understood them from this book.
 
-# The Problem of Unsatisfactoriness
+## The Problem of Unsatisfactoriness
 
 We can see a feeling of unsatisfactoriness constantly in our daily lives. 
 
@@ -48,7 +48,7 @@ Buddhism tries to answer why life feels this way. According to Buddhism, the ans
 2. We believe our happiness comes from certain things and become attached to them. But when those things change or disappear, we suffer because we cannot accept the change.
 3. Our attachments are based on stories we tell ourselves about who we are. But in reality, the things that make up our identity are fluid and constantly changing.
 
-# Attachment and Identity
+## Attachment and Identity
 
 We often believe our identities are based on our physical appearance or the mental processes happening inside us. To better understand these mental processes, Buddhism breaks them further into different parts:
 
@@ -60,7 +60,7 @@ Besides these, Buddhism also includes “consciousness”, the observer of all t
 
 All these different parts are things we usually identify ourselves with, but they are constantly changing. Claiming any one of them as our fixed identity creates false expectations about reality. According to Buddhism, this is one of the core reasons why we become attached to impermanent things.
 
-# How Attachment Creates Dissatisfaction
+## How Attachment Creates Dissatisfaction
 
 Our likes and dislikes gradually strengthen into attachments. Buddhism describes different forms of attachment, such as:
 - Attachment to sensual pleasure
@@ -69,7 +69,7 @@ Our likes and dislikes gradually strengthen into attachments. Buddhism describes
 
 These attachments constantly push us toward becoming someone new. A new identity may feel exciting when we first achieve it. But over time, it too becomes ordinary, and we start searching for yet another identity to pursue.
 
-# What Buddhism Suggests Instead
+## What Buddhism Suggests Instead
 
 This raises an important question: how do we stop constantly chasing new identities?
 
@@ -79,7 +79,7 @@ This does not mean forcing ourselves to hate pleasure or ambition. Rather, it me
 
 But does this mean we should stop acting altogether or give up all ambition? Not necessarily. We can still be ambitious about learning something, building something, or helping others. But the difference is that these actions no longer need to come from a desperate need to become “the successful person,” “the intelligent person,” or “the important person.” Similarly, we can still work to make the world better for others, but without being driven primarily by greed, hatred, or delusions about reality.
 
-# The Practical Side of Buddhism
+## The Practical Side of Buddhism
 
 All of this can sound very theoretical. In practice, Buddhism says that developing this state of dispassion begins with understanding reality as clearly as possible, without constantly filtering it through what we want reality to be.
 
@@ -91,7 +91,7 @@ For example:
 
 Finally, Buddhism places enormous importance on awareness and meditation. It encourages people to observe how thoughts arise and disappear inside the mind, and how constantly reacting to those thoughts traps us in a cycle of endlessly seeking one thing after another. Meditation, in this sense, is not about suppressing thoughts. It is about learning to observe thoughts without immediately judging them, feeding them, or acting on them.
 
-# Final Thoughts
+## Final Thoughts
 
 Buddhism, at least as I currently understand it, feels less about rejecting life and more about understanding why we keep chasing things that never fully satisfy us.
 

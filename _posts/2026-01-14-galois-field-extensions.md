@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-4.html
   - /mathematics/2026/01/14/galois-4.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 4 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,7 +22,7 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 4: Fields
+## Part 4: Fields
 
 From now on, we consider all known quantities to come from a "Field". A
 field is closed under the basic algebraic operations like addition,
@@ -32,7 +32,7 @@ supported in a field. We represent our field of known quantities as $K$.
 $K$ contains the coefficients of the given polynomial and other rational
 numbers. We sometimes also assume it to contain roots of unity.
 
-## Field Extension
+### Field Extension
 
 Suppose $g(x)$ is an irreducible polynomial with coefficients from $K$.
 Let $t$ be a root of $g(x)$. Then, we can introduce a new element $t$ to
@@ -53,7 +53,7 @@ polynomials. Since $g(x)$ is irreducible, the GCD of $a, g$ is $1$.
 Hence all elements of $K(t)$ can be inverted and we can define division
 as multiplication by the inverse.
 
-## Splitting Field
+### Splitting Field
 
 The field extension $K(r_1, r_2, \ldots, r_n)$ which contains all the
 roots of the polynomial of the polynomial is called the Splitting Field.

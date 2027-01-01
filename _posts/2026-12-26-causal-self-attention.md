@@ -8,12 +8,12 @@ mathjax: true
 redirect_from:
   - /artificial_intelligence/2026/12/26/attention-1.html
 ---
-# Table of Contents
+## Table of Contents
 This is a multi-part series on Attention Mechanism, based on my own study-notes. To navigate to any other part within this series, click on the corresponding link below.
  - [Part 1: Causal Self-Attention](/ai/causal-self-attention/)
  - [Part 2: KV Cache](/ai/kv-cache/)
 
-# Part 1: Causal Self-Attention
+## Part 1: Causal Self-Attention
 Causal Self-attention allows each token to look at other tokens preceding it and mix information from them into the current token. This mechanism is a fundamental building block of Large Language Models (LLMs).
 
 Self-Attention uses three different learned embeddings per token:
@@ -55,7 +55,7 @@ o_i &= \sum_{j=1}^{i} a_{ij} v_j
 \end{align*}
 $$
 
-## Matrix Version
+### Matrix Version
 We now take the scalar version of attention defintions to a matrix version to be able to compute the token embeddings of multiple tokens all at once.
 
 Let us assume we have embeddings of input tokens of $N$ tokens stacked as $N$ $d-$dimensional row vectors. For the first layer, this could be learned dense token embeddings obtained through an embedding lookup. For other layers, this could be token embeddings from the previous layer. Let us call this matrix, $X \in \mathbb{R}^{N \times d}$.  
@@ -81,7 +81,7 @@ $$O = \text{softmax} \left ( \frac{QK^T}{\sqrt{d}} + M \right )V$$
 
 The softmax operator normalizes each row vector to sum upto $1$.
 
-# Multi-Head Attention
+## Multi-Head Attention
 
 We often would like the model to learn multiple aspects about the same token. Each of these can have their own attention patterns. Compressing all these into a single attention head can be difficult to achieve. For this purpose, we use multiple independent copies of attention mechanism per token:
 
@@ -96,7 +96,7 @@ $$O = [O_1 O_2 \ldots O_H] W_O$$
 $W_O$ mixes information across heads for the same token. It never mixes across tokens.
 
 
-## Reference
+### Reference
  - [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762): The original Transformer paper. It introduced the Transformer architecture, using causal self-attention mechanism described here and demonstrated that attention-based architectures could replace recurrent neural networks (RNNs) for sequence-to-sequence tasks such as language translation.
 
 

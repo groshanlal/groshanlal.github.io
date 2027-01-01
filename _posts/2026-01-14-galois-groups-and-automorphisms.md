@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-6.html
   - /mathematics/2026/01/14/galois-6.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 6 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,7 +22,7 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 6: Groups
+## Part 6: Groups
 
 In the last section, we observed that the allowed root permutations of 
 $(r_1,r_2,\ldots,r_n)$ map one root of $g$ to another root. And we also observed that, for any any two roots $t$ and $t'$, we can find the corresponding root permutation that maps $t \to t'$.
@@ -33,7 +33,7 @@ A set of permutations that contains the identity permutation and are
 closed under compositions is called a **"Group"**. The group of allowed root permutations is called the Galois Group: $\text{Gal}(K(r_1,r_2,\ldots,r_n)/K)$. The size of the Galois Group = degree of $g(x)$. All possible $n!$ permutations form the permutation group $S_n$. Galois Group is a
 subgroup of $S_n$.
 
-## Automorphisms
+### Automorphisms
 
 Given any permutation $\sigma \in \text{Gal}(K(r_1,r_2,\ldots,r_n)/K)$ that maps $t \to t'$, we
 can apply it on the entire field, since any element of the field can be
@@ -79,7 +79,7 @@ where $x, y$ are polynomials of the
 form $\psi(r_1,r_2,\ldots,r_n)$. Hence $\sigma$ defined this way is an
 automorphism from $K(r_1,r_2,\ldots,r_n)$ to itself.
 
-## Examples of Galois Groups
+### Examples of Galois Groups
 
 For the general polynomial of $n^{th}$ degree, the Galois Group contains
 all the $n!$ permutations.
@@ -94,7 +94,7 @@ $\alpha^j$, $\sigma(\alpha^j) = \sigma(\alpha)^j = \alpha^{ij}$. In this
 way, there are only $p$ possible root permutations:
 $\sigma(\alpha) = \alpha^i$ where $i = 1,2,3\ldots,p$.
 
-## Fixed Points
+### Fixed Points
 
 From the previous section, we know that:
 -  If any polynomial expression in roots is equal to some $k \in K$, then, 

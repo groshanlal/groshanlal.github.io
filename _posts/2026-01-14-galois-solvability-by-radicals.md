@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-8.html
   - /mathematics/2026/01/14/galois-8.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 8 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -31,7 +31,7 @@ Suppose we have an irreducible resolvent polynomial $g(x)$ with coefficents from
 Before we prove this statement, we explore the consequences of
 having a Normal Subgroup of size $1/p$ times the Group.
 
-## Quotient Group
+### Quotient Group
 
 For any normal subgroup $H$ of $G$, the cosets form a group defined by:
 
@@ -42,7 +42,7 @@ the Quotient Group $G/H$. The size of the Quotient Group $=$ number of cosets $=
 
 Each coset corresponds to permutations that map $t$ to some other roots of some specific factor of $g(x)$. Thus, the quotient group can be seen as permutations that map one factor of the $g$ to another factor of $g$.
 
-## Quotient Group is Cyclic
+### Quotient Group is Cyclic
 
 For $\sigma \in G/H$, we can form the subgroup:
 
@@ -61,7 +61,7 @@ choice of $\sigma$ (as long as, it is not the identity element).
 For our purpose, let us represent the cosets as $H$, $\sigma H$,
 $\sigma^2 H$, $\ldots$, $\sigma^{p-1} H$, where $\sigma \in G, \sigma \notin H$. It does not matter which $\sigma$ we choose. We can still represent the quotient group using the abovce formulation. As a consequence, any permutation in $G$ can be represented as $\sigma^i h$, where $h \in H$.
 
-## Proof of Solvability
+### Proof of Solvability
 
 Here is a sketch of the proof of the converse statement, inspired from
 Lagrange Resolvents. Given $H$, we can apply the permutations in $H$ on $t$ to obtain $t_1$, $t_2$, $\ldots$, $t_m$ with $mp = n = \text{deg}(g)$. We can
@@ -151,7 +151,7 @@ This shows that $N \subseteq H$. But, $N$ and $H$ are of the same size. Thus $N 
 
 This shows that the Galois Group of $g(x)$ (after factorization) over $K(r)$ is $H$.
 
-## Conclusion
+### Conclusion
 
 We have shown that the process of solving a polynomial by radicals can
 be understood entirely through the structure of its Galois group. Each

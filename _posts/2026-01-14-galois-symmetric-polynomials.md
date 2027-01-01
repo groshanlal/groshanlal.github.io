@@ -10,7 +10,7 @@ redirect_from:
   - /math/2026/01/14/galois-1.html
   - /mathematics/2026/01/14/galois-1.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 1 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -23,9 +23,9 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 1: Prerequisites
+## Part 1: Prerequisites
 
-## Introduction
+### Introduction
 
 This writeup presents Galois Theory, the way it started. By Galois's time, we knew how to solve polynomials of degree $2, 3$, and $4$. However, all attempts to solve degree $5$ polynomials failed. Galois and his contemporaries were working on why polynomials of degree 5 was hard to solve. Galois came up with a criterion which describes when can a polynomial be solved in terms of basic algebraic operations (like addition, subtraction, multiplication, division) and root operations (like square roots, cube roots, etc.). With this theory, Galois was able to establish that polynomials of degree 5 and above cannot be solved with basic algebraic operations and roots.
 
@@ -33,7 +33,7 @@ Galois submitted his memoir containing his theory for peer review. However, Galo
 
 This writeup tries to rediscover Galois Theory from first principles, following the trail of thoughts of the predescessors of Galois who developed methods to solve various polynomials. It then follows Galois' attempt at extending these methods to come up with his theory of polynomial solvability. This writeup is based on my notes from reading Harold Edwards' book on Galois Theory, which tries to explain Galois' original work. It does not assume any prior experience in Algebra beyond what is typically covered at high school level. 
 
-## Polynomial
+### Polynomial
 
 Consider a polynomial with coefficients $(a_0, a_1, \ldots, a_{n-1}, a_n)$ that has roots $(r_1, r_2, \ldots r_{n-1}, r_n)$: 
 
@@ -61,7 +61,7 @@ We observe that the $n$ elementary symmetric polynomial expressions in roots are
 
 We do not prove Newton's Theorem here. In the next section, we provide a rough sketch of proof.
 
-## Newton's Theorem on Symmetric Polynomials
+### Newton's Theorem on Symmetric Polynomials
 
 The proof uses induction on the number of variables. We use an example polynomial:
 
@@ -115,7 +115,7 @@ variable $c$ can be replaced with any one of $a, b$, or $c$. Thus, the
 polynomial expression is a degree $2$ equation with $3$ roots. Hence, it
 is a constant polynomial, without any terms with powers of $c$. What remains is an expression independent of $c$, only containing $e_1, e_2, e_3$.
 
-## Symmetric Polynomial of Roots
+### Symmetric Polynomial of Roots
 
 Here is a summary of what we know:
 

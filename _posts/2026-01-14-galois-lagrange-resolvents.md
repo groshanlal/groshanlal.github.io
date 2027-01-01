@@ -9,7 +9,7 @@ redirect_from:
   - /math/2026/01/14/galois-3.html
   - /mathematics/2026/01/14/galois-3.html
 ---
-# Table of Contents
+## Table of Contents
 This is Part 3 out of the 8 part series on Galois Theory. 
 
 To navigate to any other part, click on the corresponding link below.
@@ -22,7 +22,7 @@ To navigate to any other part, click on the corresponding link below.
  - [Part 7: Factorization of the Resolvent Polynomial](/math/galois-normal-subgroups/)
  - [Part 8: Solvability](/math/galois-solvability-by-radicals/)
 
-# Part 3: Lagrange Resolvent
+## Part 3: Lagrange Resolvent
 
 In this section, we unify the solution methods used for solving the quadratic, cubic and quartic equations.
 
@@ -41,7 +41,7 @@ Lagrange Resolvent. From the previous section, we observe that this
 method seems to work for degree $2$ and degree $3$ equations. Degree $4$
 seems to use a different resolvent.
 
-## Resolvent Polynomial
+### Resolvent Polynomial
 
 $g(x)$ is called the resolvent polynomial. For the polynomials that we
 have tried solving so far, the resolvent polynomial always had
@@ -57,7 +57,7 @@ For the polynomials that we have tried solving so far, the resolvent
 polynomial has also been solvable. Here is how this works for degree $2$
 and degree $3$ polynomials.
 
-## Solving quadratic with Lagrange Resolvent
+### Solving quadratic with Lagrange Resolvent
 
 For the quadratic polynomial $f(x) = (x-r_1)(x-r_2)$, the resolvents are
 
@@ -79,7 +79,7 @@ We can choose any one of these without loss of generality. Let us say
 our choice corresponds to $t_1 = r_1 - r_2$. Since we know $r_1 + r_2$
 and $r_1 - r_2$, we can solve this linear system to get $r_1$ and $r_2$.
 
-## Solving cubic with Lagrange Resolvent
+### Solving cubic with Lagrange Resolvent
 
 For the cubic polynomial $f(x) = (x-r_1)(x-r_2)(x-r_3)$, the resolvents
 are
@@ -133,7 +133,7 @@ $$
 
 we can solve for the individual roots by solving the system of linear equations.
 
-## Solving quartic with Lagrange Resolvent
+### Solving quartic with Lagrange Resolvent
 
 In the previous section, we showed that the quartic can be solved using
 the resolvent:
@@ -229,7 +229,7 @@ is symmetric in the roots $r_1$, $r_2$, $r_3$, $r_4$ and is a known
 quantity. With these restriction, all $t_i\text{s}$ get fixed. From these, the
 roots can be solved using a system of linear equations.
 
-## Roots of unity with Lagrange Resolvent
+### Roots of unity with Lagrange Resolvent
 
 We can solve for any primitive root of unity using Lagrange Resolvent, going beyond the quartic equation.
 
@@ -293,7 +293,7 @@ to be a known quantity by the exact same method as in showing $t^{p-1}$
 to be a known quantity. Once we find all $u_i\text{s}$, we can solve for
 $\alpha$ from the system of linear equations.
 
-## Lagrange Theorem on Resolvents
+### Lagrange Theorem on Resolvents
 
 So far, we have observed that, once we have solved the resolvent polynomial $g(x)$, we can find the roots of the polynomial $f(x)$.
 
