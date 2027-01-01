@@ -3,6 +3,10 @@ layout: default
 ---
 
 <div class="home">
+  {%- assign heading = page.heading | default: page.title -%}
+  {%- if heading -%}
+    <h1 class="page-heading">{{ heading | escape }}</h1>
+  {%- endif -%}
   <div class="home-intro">
     {{ content }}
   </div>
