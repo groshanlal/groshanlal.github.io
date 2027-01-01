@@ -53,8 +53,36 @@ layout: default
 
         <div class="category-section" id="{{ category }}">
           <h2 class="category-heading">{{ cat_display }}</h2>
+
+          {%- comment -%} Series in this category, each listed in part order {%- endcomment -%}
+          {%- assign cat_series = cat_posts | where_exp: "post", "post.series" | map: "series" | uniq -%}
+          {%- for series_name in cat_series -%}
+            {%- assign series_posts = cat_posts | where: "series", series_name | sort: "part" -%}
+            {%- assign series_info = site.data.series | where: "name", series_name | first -%}
+            {%- assign series_prefix = series_name | append: ": " -%}
+            <div class="series-group" id="{{ series_name | slugify }}">
+              {%- comment -%} Series date = date of Part 1 {%- endcomment -%}
+              {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+              <span class="post-meta">{{ series_posts.first.date | date: date_format }}</span>
+              <h3 class="series-heading"><a href="{{ series_posts.first.url | relative_url }}">{{ series_name | escape }}</a> <span class="series-count">· {{ series_posts.size }} parts</span></h3>
+              {%- comment -%} Blurbs hidden for now; text kept in _data/series.yml. To show again, delete this comment wrapper.
+              {%- if series_info.blurb -%}
+                <div class="series-blurb">{{ series_info.blurb | markdownify }}</div>
+              {%- endif -%}
+              {%- endcomment -%}
+              <ol class="series-list">
+                {%- for post in series_posts -%}
+                  <li><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | remove_first: series_prefix | escape }}</a></li>
+                {%- endfor -%}
+              </ol>
+            </div>
+          {%- endfor -%}
+
+          {%- comment -%} Posts not in any series, newest first {%- endcomment -%}
+          {%- assign standalone_posts = cat_posts | where_exp: "post", "post.series == nil" -%}
+          {%- if standalone_posts.size > 0 -%}
           <ul class="post-list">
-            {%- for post in cat_posts -%}
+            {%- for post in standalone_posts -%}
             <li>
               {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
               <span class="post-meta">{{ post.date | date: date_format }}</span>
@@ -69,6 +97,7 @@ layout: default
             </li>
             {%- endfor -%}
           </ul>
+          {%- endif -%}
         </div>
       {%- endif -%}
     {%- endfor -%}
@@ -112,6 +141,46 @@ layout: default
     background-color: #333;
     color: #fff;
     text-decoration: none;
+  }
+
+  .series-group {
+    margin-bottom: 1.75rem;
+  }
+
+  .series-heading {
+    font-size: 1.5rem;
+    margin: 0 0 0.25rem 0;
+  }
+
+  .series-count {
+    font-weight: normal;
+    font-size: 0.9rem;
+    color: #828282;
+  }
+
+  .series-blurb p {
+    margin: 0 0 0.75rem 0;
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .series-list {
+    margin: 0 0 0 1.4rem;
+  }
+
+  .series-list li {
+    margin: 0.35rem 0;
+    font-size: 1.125rem;
+    line-height: 1.4;
+  }
+
+  .series-list li::marker {
+    color: #2a7ae2;
+  }
+
+  .series-list .post-link {
+    font-size: inherit;
   }
 
   .category-section {

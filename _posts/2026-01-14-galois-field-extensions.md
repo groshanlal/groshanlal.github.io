@@ -4,6 +4,8 @@ title:  "Rediscovering Galois Theory: Fields and Field Extensions"
 description: "An intuitive introduction to fields, field extensions and splitting fields: the language Galois theory uses to describe which quantities are known."
 date:   2026-01-14
 categories: [math]
+series: "Rediscovering Galois Theory"
+part: 4
 mathjax: true
 redirect_from:
   - /math/2026/01/14/galois-4.html

@@ -4,6 +4,8 @@ title:  "Rediscovering Galois Theory: Groups and Automorphisms"
 description: "How the allowed root permutations form the Galois group, how they act as field automorphisms, and worked examples of Galois groups and their fixed points."
 date:   2026-01-14
 categories: [math]
+series: "Rediscovering Galois Theory"
+part: 6
 mathjax: true
 redirect_from:
   - /math/2026/01/14/galois-6.html
