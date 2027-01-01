@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "The Second Button"
+description: "A very short satirical story about product metrics and engagement: a team must decide what to do about a button that fails one in every five clicks."
 date:   2026-10-02
 categories: [stories]
 mathjax: true

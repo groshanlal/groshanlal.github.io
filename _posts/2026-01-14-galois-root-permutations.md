@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Root Permutations"
+description: "Which permutations of a polynomial's roots are allowed? Using the quartic as a guide, see how root permutations decide which root expressions can be evaluated."
 date:   2026-01-14
 categories: [math]
 mathjax: true

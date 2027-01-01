@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Debt and the Hidden Imbalance of Risk"
+description: "A short history of debt and interest, from Mesopotamian loans and medieval banks to Islamic risk-sharing finance, and why borrowers carry most of the risk."
 date:   2026-03-24
 categories: [society]
 mathjax: true

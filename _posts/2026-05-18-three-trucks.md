@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "The Three Trucks And Infra Upgrade"
+description: "A satirical short story about about technical debt and quick fixes at workplace: a warehouse manager keeps three dying delivery trucks alive, until he asks the shopkeeper for help."
 date:   2026-05-18
 categories: [stories]
 mathjax: true

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Reinforcement Learning: From MDPs to Actor-Critic"
+description: "Reinforcement learning notes based on Sutton and Barto: MDPs, Bellman equations, Monte Carlo, TD, SARSA, Q-learning, policy gradients and actor-critic."
 date:   2026-07-30
 categories: [ai]
 mathjax: true

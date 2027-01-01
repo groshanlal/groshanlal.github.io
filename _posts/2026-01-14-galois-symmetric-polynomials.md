@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Symmetric Polynomials"
+description: "Why are polynomials up to degree four solvable by radicals, but not the general quintic? Part 1 covers Vieta's formulas and symmetric polynomials."
 date:   2026-01-14
 categories: [math]
 mathjax: true

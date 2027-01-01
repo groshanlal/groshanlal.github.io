@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Solving Cubics and Quartics"
+description: "How quadratics, cubics and quartics are solved by radicals: completing the square, Cardano's and Ferrari's methods, and the resolvent polynomial behind them."
 date:   2026-01-14
 categories: [math]
 mathjax: true

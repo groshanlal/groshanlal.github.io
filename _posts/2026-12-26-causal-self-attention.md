@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Causal Self-Attention in Transformers"
+description: "How causal self-attention works in transformers: queries, keys and values, scaled dot-product attention, the causal mask, and multi-head attention."
 date:   2026-12-26
 categories: [ai]
 mathjax: true

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Groups and Automorphisms"
+description: "How the allowed root permutations form the Galois group, how they act as field automorphisms, and worked examples of Galois groups and their fixed points."
 date:   2026-01-14
 categories: [math]
 mathjax: true

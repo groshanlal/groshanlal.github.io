@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "A/B Testing: Statistical Significance and Power"
+description: "A first-principles guide to A/B testing: null hypothesis, significance, statistical power, sample size from minimum detectable effect, and avoiding p-hacking."
 date:   2026-11-20
 categories: [ai]
 mathjax: true

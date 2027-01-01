@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Buddhism Beyond the Jargon"
+description: "A plain-language summary of the Buddha's core teachings on impermanence, attachment, identity and dissatisfaction, based on Thanissaro Bhikkhu's short book."
 date:   2026-05-26
 categories: [society]
 mathjax: true

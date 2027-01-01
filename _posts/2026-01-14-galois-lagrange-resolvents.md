@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Lagrange Resolvents"
+description: "Lagrange resolvents unify the solutions of quadratic, cubic and quartic equations using roots of unity, leading up to Lagrange's theorem on resolvents."
 date:   2026-01-14
 categories: [math]
 mathjax: true

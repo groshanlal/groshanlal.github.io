@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Normal Subgroups"
+description: "How adjoining a radical factors the resolvent polynomial and shrinks the Galois group, introducing subgroups, cosets and normal subgroups with examples."
 date:   2026-01-14
 categories: [math]
 mathjax: true

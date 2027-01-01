@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Rediscovering Galois Theory: Solvability by Radicals"
+description: "The final part: quotient groups, why they are cyclic, and how a chain of normal subgroups in the Galois group yields a solution of a polynomial by radicals."
 date:   2026-01-14
 categories: [math]
 mathjax: true

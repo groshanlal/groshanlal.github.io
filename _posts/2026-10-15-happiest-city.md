@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "The Happiest City"
+description: "A literary short story about ambition, parental expectations and the stories families tell themselves, set in a city that keeps winning a happiness survey."
 date:   2026-10-15
 categories: [stories]
 mathjax: true
