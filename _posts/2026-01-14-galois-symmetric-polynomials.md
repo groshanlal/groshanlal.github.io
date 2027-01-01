@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-1"
+title:  "Rediscovering Galois Theory: Symmetric Polynomials"
 date:   2026-01-14
 categories: [math]
 mathjax: true

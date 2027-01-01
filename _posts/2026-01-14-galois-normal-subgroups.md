@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-7"
+title:  "Rediscovering Galois Theory: Normal Subgroups"
 date:   2026-01-14
 categories: [math]
 mathjax: true

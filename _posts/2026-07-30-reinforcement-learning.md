@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Intro to Reinforcement Learning"
+title:  "Reinforcement Learning: From MDPs to Actor-Critic"
 date:   2026-07-30
 categories: [ai]
 mathjax: true

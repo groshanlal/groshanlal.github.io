@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "A/B Testing or Hypothesis Testing"
+title:  "A/B Testing: Statistical Significance and Power"
 date:   2026-11-20
 categories: [ai]
 mathjax: true

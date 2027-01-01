@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-5"
+title:  "Rediscovering Galois Theory: Root Permutations"
 date:   2026-01-14
 categories: [math]
 mathjax: true

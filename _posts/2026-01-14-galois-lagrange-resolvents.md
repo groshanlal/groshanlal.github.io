@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-3"
+title:  "Rediscovering Galois Theory: Lagrange Resolvents"
 date:   2026-01-14
 categories: [math]
 mathjax: true

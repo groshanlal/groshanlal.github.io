@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-4"
+title:  "Rediscovering Galois Theory: Fields and Field Extensions"
 date:   2026-01-14
 categories: [math]
 mathjax: true

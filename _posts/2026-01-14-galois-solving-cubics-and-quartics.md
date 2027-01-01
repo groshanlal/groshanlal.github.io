@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-2"
+title:  "Rediscovering Galois Theory: Solving Cubics and Quartics"
 date:   2026-01-14
 categories: [math]
 mathjax: true

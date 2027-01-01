@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Attention Mechanism: Causal Self-Attention"
+title:  "Causal Self-Attention in Transformers"
 date:   2026-12-26
 categories: [ai]
 mathjax: true

@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-6"
+title:  "Rediscovering Galois Theory: Groups and Automorphisms"
 date:   2026-01-14
 categories: [math]
 mathjax: true

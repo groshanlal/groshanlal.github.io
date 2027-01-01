@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Rediscovering Galois Theory: Part-8"
+title:  "Rediscovering Galois Theory: Solvability by Radicals"
 date:   2026-01-14
 categories: [math]
 mathjax: true
