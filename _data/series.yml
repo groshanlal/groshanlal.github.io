@@ -1,6 +1,0 @@
-# One entry per post series. `name` must match the `series:` front matter of its posts.
-# `blurb` is shown under the series heading on the blog index (Markdown allowed).
-- name: Rediscovering Galois Theory
-  blurb: "Galois theory rebuilt from first principles: starting from how quadratics, cubics and quartics are solved, and building up to why the general quintic has no formula. Everything is developed from scratch with only high-school algebra, following Harold Edwards' book *Galois Theory*."
-- name: Attention Mechanism
-  blurb: "A growing series on how LLMs work under the hood, built up from first principles: attention and causal masking, attention heads (MHA, MQA, GQA), efficient inference with KV caching and Flash Attention, and onward to linear attention, RoPE positional embeddings, SwiGLU feed-forward networks and normalization."

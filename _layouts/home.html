@@ -62,18 +62,12 @@ layout: default
           {%- assign cat_series = cat_posts | where_exp: "post", "post.series" | map: "series" | uniq -%}
           {%- for series_name in cat_series -%}
             {%- assign series_posts = cat_posts | where: "series", series_name | sort: "part" -%}
-            {%- assign series_info = site.data.series | where: "name", series_name | first -%}
             {%- assign series_prefix = series_name | append: ": " -%}
             <div class="series-group" id="{{ series_name | slugify }}">
               {%- comment -%} Series date = date of Part 1 {%- endcomment -%}
               {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
               <span class="post-meta">{{ series_posts.first.date | date: date_format }}</span>
               <h3 class="series-heading"><a href="{{ series_posts.first.url | relative_url }}">{{ series_name | escape }}</a> <span class="series-count">· {{ series_posts.size }} parts</span></h3>
-              {%- comment -%} Blurbs hidden for now; text kept in _data/series.yml. To show again, delete this comment wrapper.
-              {%- if series_info.blurb -%}
-                <div class="series-blurb">{{ series_info.blurb | markdownify }}</div>
-              {%- endif -%}
-              {%- endcomment -%}
               <ol class="series-list">
                 {%- for post in series_posts -%}
                   <li><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | remove_first: series_prefix | escape }}</a></li>
@@ -160,13 +154,6 @@ layout: default
     font-weight: normal;
     font-size: 0.9rem;
     color: #828282;
-  }
-
-  .series-blurb p {
-    margin: 0 0 0.75rem 0;
-    color: #555;
-    font-size: 0.9rem;
-    line-height: 1.6;
   }
 
   .series-list {
